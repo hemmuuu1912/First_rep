@@ -9,8 +9,8 @@
     --bg:#ffffff;
     --text:#2a2a2a;
     --muted:#555;
-    --accent1:#dcd6f7;   /* lavender */
-    --accent2:#c2f0e6;   /* mint */
+    --accent1:#dcd6f7;  
+	--accent2:#c2f0e6;   
     --primary:#7158e2;
     --radius:14px;
     --shadow:0 6px 16px rgba(0,0,0,0.06);
@@ -20,7 +20,7 @@
   body{
     margin:0;
     font-family:"Poppins",sans-serif;
-    background:linear-gradient(120deg,#ffffff,#f8f9ff 60%,#f5fffc);
+    background-color: #e6fff3 ;
     color:var(--text);
     line-height:1.6;
     scroll-behavior:smooth;
@@ -188,10 +188,8 @@
     <h2>Projects</h2>
     <ul class="projects">
       <li>Personal Portfolio Website</li>
-      <li>Student Management System</li>
       <li>Basic Calculator</li>
-      <li>Mini Data Visualizer (Python)</li>
-      <li>Responsive Web Form</li>
+     <li>Responsive Web Form</li>
     </ul>
   </section>
 
@@ -210,11 +208,9 @@
       <select id="role" name="role" required>
         <option value="">-- Select --</option>
         <option>Student</option>
-        <option>Teacher</option>
         <option>Developer</option>
         <option>Other</option>
       </select>
-
       <label>What did you like most?</label>
       <div class="inline">
         <label><input type="radio" name="like" value="Design" required> Design</label>
@@ -222,7 +218,6 @@
         <label><input type="radio" name="like" value="Layout"> Layout</label>
         <label><input type="radio" name="like" value="Colors"> Colors</label>
       </div>
-
       <label>Areas to improve:</label>
       <div class="inline">
         <label><input type="checkbox" name="improve" value="Design"> Design</label>
@@ -238,11 +233,6 @@
     </form>
   </section>
 </main>
-
-<footer>
-  © 2025 Hemangi Barot | Portfolio & Survey | JG University
-</footer>
-
 <script>
   document.querySelectorAll('a[href^="#"]').forEach(link=>{
     link.addEventListener('click',e=>{
@@ -262,3 +252,4 @@
 </script>
 </body>
 </html>
+
