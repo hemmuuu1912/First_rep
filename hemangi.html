@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemangi Barot | Portfolio & Survey</title>
+<style>
+  :root{
+    --bg:#ffffff;
+    --text:#2a2a2a;
+    --muted:#555;
+    --accent1:#dcd6f7;   /* lavender */
+    --accent2:#c2f0e6;   /* mint */
+    --primary:#7158e2;
+    --radius:14px;
+    --shadow:0 6px 16px rgba(0,0,0,0.06);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Poppins",sans-serif;
+    background:linear-gradient(120deg,#ffffff,#f8f9ff 60%,#f5fffc);
+    color:var(--text);
+    line-height:1.6;
+    scroll-behavior:smooth;
+  }
+
+  /* header */
+  header{
+    background:linear-gradient(90deg,var(--accent1),var(--accent2));
+    padding:18px 24px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:var(--shadow);
+  }
+  header h1{
+    font-size:22px;
+    font-weight:700;
+    color:#2a1b55;
+    margin:0;
+  }
+  nav a{
+    text-decoration:none;
+    color:#1e1e1e;
+    font-weight:600;
+    margin-left:16px;
+    padding:6px 10px;
+    border-radius:10px;
+  }
+  nav a:hover{
+    background:rgba(255,255,255,0.6);
+  }
+
+  main{
+    max-width:1000px;
+    margin:50px auto;
+    padding:0 20px;
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+  }
+
+  section{
+    background:var(--bg);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:30px;
+  }
+
+  h2{
+    margin-top:0;
+    color:#3a2c77;
+  }
+
+  /* education */
+  .edu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+    margin-top:14px;
+  }
+  .edu{
+    background:#fafbff;
+    border-radius:12px;
+    padding:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.04);
+  }
+  .edu h4{margin:0 0 8px 0;color:#3a2c77;}
+  .edu p{margin:0;font-size:14px;color:var(--muted);}
+
+  /* projects */
+  ul.projects{list-style:none;padding:0;margin:10px 0;}
+  ul.projects li{
+    background:#f7f7ff;
+    margin:8px 0;
+    padding:10px 12px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.04);
+  }
+
+  /* form */
+  form{display:flex;flex-direction:column;gap:14px;}
+  label{font-weight:600;font-size:14px;}
+  input,select,textarea{
+    width:100%;
+    padding:10px 12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    font-family:inherit;
+    font-size:14px;
+  }
+  .inline{display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
+  button{
+    background:linear-gradient(90deg,var(--accent1),var(--accent2));
+    border:none;
+    border-radius:10px;
+    padding:12px 18px;
+    font-weight:700;
+    cursor:pointer;
+    color:#2a2a2a;
+    box-shadow:var(--shadow);
+    transition:transform .2s ease;
+  }
+  button:hover{transform:translateY(-2px);}
+
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+    margin:40px 0 30px;
+  }
+
+  @media(max-width:700px){
+    header{flex-direction:column;align-items:flex-start;gap:10px;}
+    nav a{margin-left:0;margin-right:10px;}
+    section{padding:22px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hemangi Barot</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#survey">Survey</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I’m <strong>Hemangi Barot</strong>, currently pursuing a <strong>B.Tech in Artificial Intelligence & Data Science</strong>
+      at <strong>JG University</strong>. I completed my <strong>Diploma from Government Polytechnic for Girls, Ahmedabad</strong>
+      with a CGPA of <strong>7.59</strong>.
+    </p>
+    <p>
+      I also completed an internship at <strong>Brainy Beam Technologies</strong> where I explored real-world applications
+      of web development and teamwork.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education & Experience</h2>
+    <div class="edu-grid">
+      <div class="edu">
+        <h4>Government Polytechnic for Girls, Ahmedabad</h4>
+        <p>Diploma in Engineering — CGPA: 7.59</p>
+      </div>
+      <div class="edu">
+        <h4>JG University</h4>
+        <p>B.Tech in Artificial Intelligence & Data Science — Pursuing</p>
+      </div>
+      <div class="edu">
+        <h4>Brainy Beam Technologies</h4>
+        <p>Internship focused on web development and data handling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="projects">
+      <li>Personal Portfolio Website</li>
+      <li>Student Management System</li>
+      <li>Basic Calculator</li>
+      <li>Mini Data Visualizer (Python)</li>
+      <li>Responsive Web Form</li>
+    </ul>
+  </section>
+
+  <section id="survey">
+    <h2>Survey Form</h2>
+    <p style="color:var(--muted)">I'd love to hear your thoughts about my portfolio! Please fill this short form.</p>
+
+    <form id="surveyForm">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+      <label for="role">You are a:</label>
+      <select id="role" name="role" required>
+        <option value="">-- Select --</option>
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Developer</option>
+        <option>Other</option>
+      </select>
+
+      <label>What did you like most?</label>
+      <div class="inline">
+        <label><input type="radio" name="like" value="Design" required> Design</label>
+        <label><input type="radio" name="like" value="Content"> Content</label>
+        <label><input type="radio" name="like" value="Layout"> Layout</label>
+        <label><input type="radio" name="like" value="Colors"> Colors</label>
+      </div>
+
+      <label>Areas to improve:</label>
+      <div class="inline">
+        <label><input type="checkbox" name="improve" value="Design"> Design</label>
+        <label><input type="checkbox" name="improve" value="Readability"> Readability</label>
+        <label><input type="checkbox" name="improve" value="More Projects"> More Projects</label>
+        <label><input type="checkbox" name="improve" value="Interactivity"> Interactivity</label>
+      </div>
+
+      <label for="feedback">Additional Feedback</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Your feedback..."></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © 2025 Hemangi Barot | Portfolio & Survey | JG University
+</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',e=>{
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  document.getElementById("surveyForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const name = data.get("name") || "Visitor";
+    const fav = data.get("like") || "Not specified";
+    alert(`Thanks, ${name}! Your feedback is recorded.\nFavorite part: ${fav}`);
+    this.reset();
+  });
+</script>
+</body>
+</html>
